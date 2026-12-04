@@ -1,75 +1,90 @@
 # Alt Strength Digest - 2026-12-04
 
-**Regime [ALT_LED]:** BTC below trend yet 90% of alts beating it - alt rotation under a weak BTC; watch closely.
+**Regime [ALT_LED]:** BTC below trend yet 89% of alts beating it - alt rotation under a weak BTC; watch closely.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 51/148 above W, 39 above M, 14 above Q, 18 above Y.  BTC -15.3% vs monthly open.
+Breadth: 38/146 above W, 36 above M, 12 above Q, 17 above Y.  BTC -18.3% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
-  TRBUSDT        vol_trend=1.86  10d range=15.7%  days flagged=1
-  OPUSDT         vol_trend=1.50  10d range=16.3%  days flagged=1
-  PENDLEUSDT     vol_trend=1.76  10d range=17.6%  days flagged=1
-  IOTAUSDT       vol_trend=1.57  10d range=17.8%  days flagged=1
+  SOMIUSDT       vol_trend=1.58  10d range=18.6%  days flagged=1
+  OPUSDT         vol_trend=1.50  10d range=16.4%  days flagged=1
+  PENDLEUSDT     vol_trend=1.76  10d range=19.7%  days flagged=1
 
 ## New IGNITE / RS-divergence flags
-  GASUSDT        IGNITE         RS_7d=+13.7%  vol_z=1.9
-  ALGOUSDT       RS-divergence  RS_7d=+44.4%  vol_z=0.7
-  BNBUSDT        RS-divergence  RS_7d=+7.6%  vol_z=-1.0
-  SHIBUSDT       RS-divergence  RS_7d=+10.6%  vol_z=-1.8
-  QTUMUSDT       RS-divergence  RS_7d=+15.5%  vol_z=0.2
-  ZECUSDT        RS-divergence  RS_7d=+46.2%  vol_z=-0.9
-  DOGEUSDT       RS-divergence  RS_7d=+13.9%  vol_z=-1.1
-  XUSDUSDT       RS-divergence  RS_7d=+18.7%  vol_z=-1.4
-  HYPEUSDT       RS-divergence  RS_7d=+19.4%  vol_z=-0.9
-  UUSDT          RS-divergence  RS_7d=+18.6%  vol_z=-0.9
-  USDEUSDT       RS-divergence  RS_7d=+18.6%  vol_z=-0.6
-  LINKUSDT       RS-divergence  RS_7d=+7.1%  vol_z=-1.6
-  ZAMAUSDT       RS-divergence  RS_7d=+9.9%  vol_z=-0.9
-  TRXUSDT        RS-divergence  RS_7d=+9.9%  vol_z=-1.8
-  POLUSDT        RS-divergence  RS_7d=+2.5%  vol_z=-1.3
-  INJUSDT        RS-divergence  RS_7d=+14.9%  vol_z=-1.5
-  LUNCUSDT       RS-divergence  RS_7d=+6.2%  vol_z=-0.7
-  RWUSDUSDT      RS-divergence  RS_7d=+18.6%  vol_z=-0.5
-  JSTUSDT        RS-divergence  RS_7d=+18.9%  vol_z=-1.0
-  NIGHTUSDT      RS-divergence  RS_7d=+16.3%  vol_z=-1.6
-  SPCXBUSDT      RS-divergence  RS_7d=+21.0%  vol_z=-1.1
-  DODOUSDT       RS-divergence  RS_7d=+14.2%  vol_z=0.0
+  SOMIUSDT       IGNITE         RS_7d=+27.8%  vol_z=6.1
+  GASUSDT        IGNITE         RS_7d=+15.5%  vol_z=2.9
+  ALGOUSDT       IGNITE         RS_7d=+46.4%  vol_z=2.2
+  BNBUSDT        IGNITE         RS_7d=+6.2%  vol_z=1.7
+  ASMLBUSDT      IGNITE         RS_7d=+23.3%  vol_z=10.0
+  EWYBUSDT       IGNITE         RS_7d=+34.8%  vol_z=2.6
+  ZECUSDT        IGNITE         RS_7d=+63.0%  vol_z=1.5
+  TRXUSDT        IGNITE         RS_7d=+11.7%  vol_z=2.0
+  ACTUSDT        IGNITE         RS_7d=+2.7%  vol_z=2.7
+  BCHUSDT        RS-divergence  RS_7d=+15.4%  vol_z=1.1
+  SHIBUSDT       RS-divergence  RS_7d=+10.4%  vol_z=-0.0
+  DOGEUSDT       RS-divergence  RS_7d=+15.0%  vol_z=0.9
+  HYPEUSDT       RS-divergence  RS_7d=+23.6%  vol_z=1.1
+  SKHYBUSDT      RS-divergence  RS_7d=+37.0%  vol_z=0.0
+  DRAMBUSDT      RS-divergence  RS_7d=+38.8%  vol_z=-0.2
+  ZAMAUSDT       RS-divergence  RS_7d=+9.8%  vol_z=1.2
+  LINKUSDT       RS-divergence  RS_7d=+7.3%  vol_z=0.2
+  MUBUSDT        RS-divergence  RS_7d=+38.9%  vol_z=-0.0
+  SPYBUSDT       RS-divergence  RS_7d=+22.8%  vol_z=0.2
+  MORPHOUSDT     RS-divergence  RS_7d=+20.5%  vol_z=1.3
+  FFUSDT         RS-divergence  RS_7d=+12.3%  vol_z=1.2
+  ARBUSDT        RS-divergence  RS_7d=+31.6%  vol_z=0.4
+  POLUSDT        RS-divergence  RS_7d=+4.8%  vol_z=0.1
+  SPCXBUSDT      RS-divergence  RS_7d=+22.5%  vol_z=-0.4
+  INJUSDT        RS-divergence  RS_7d=+18.3%  vol_z=-0.2
+  NVDABUSDT      RS-divergence  RS_7d=+14.7%  vol_z=0.0
+  LUNCUSDT       RS-divergence  RS_7d=+5.8%  vol_z=-0.3
+  JSTUSDT        RS-divergence  RS_7d=+22.2%  vol_z=0.6
+  XUSDUSDT       RS-divergence  RS_7d=+23.2%  vol_z=-0.4
+  UUSDT          RS-divergence  RS_7d=+23.1%  vol_z=0.5
+  USDEUSDT       RS-divergence  RS_7d=+23.1%  vol_z=-0.0
+  NIGHTUSDT      RS-divergence  RS_7d=+20.1%  vol_z=-0.7
+  DODOUSDT       RS-divergence  RS_7d=+15.1%  vol_z=0.6
 
 ## New entrants to the Early top-20
-  #1   GASUSDT        early=0.737  stage=IGNITE
-  #2   ALGOUSDT       early=0.718  stage=RUN
-  #3   BNBUSDT        early=0.685  stage=-
-  #4   SHIBUSDT       early=0.680  stage=-
-  #5   QTUMUSDT       early=0.668  stage=RUN
-  #6   ZECUSDT        early=0.665  stage=RUN
-  #7   DOGEUSDT       early=0.663  stage=-
-  #8   XUSDUSDT       early=0.663  stage=RUN
-  #9   HYPEUSDT       early=0.662  stage=-
-  #10  UUSDT          early=0.614  stage=-
-  #12  USDEUSDT       early=0.587  stage=RUN
-  #14  LINKUSDT       early=0.551  stage=-
-  #15  ZAMAUSDT       early=0.549  stage=-
-  #16  TRXUSDT        early=0.546  stage=-
-  #17  POLUSDT        early=0.533  stage=-
-  #18  TRBUSDT        early=0.531  stage=ACCUM
-  #19  OPUSDT         early=0.530  stage=ACCUM
-  #20  INJUSDT        early=0.497  stage=-
+  #1   SOMIUSDT       early=0.811  stage=IGNITE
+  #2   GASUSDT        early=0.747  stage=IGNITE
+  #3   BCHUSDT        early=0.730  stage=-
+  #4   ALGOUSDT       early=0.721  stage=IGNITE
+  #5   BNBUSDT        early=0.699  stage=IGNITE
+  #6   SHIBUSDT       early=0.698  stage=-
+  #7   ASMLBUSDT      early=0.677  stage=IGNITE
+  #8   DOGEUSDT       early=0.675  stage=-
+  #9   HYPEUSDT       early=0.675  stage=RUN
+  #10  SKHYBUSDT      early=0.672  stage=RUN
+  #12  DRAMBUSDT      early=0.662  stage=-
+  #13  ZECUSDT        early=0.642  stage=IGNITE
+  #15  ZAMAUSDT       early=0.566  stage=-
+  #16  LINKUSDT       early=0.566  stage=-
+  #17  MUBUSDT        early=0.566  stage=RUN
+  #18  TRXUSDT        early=0.560  stage=IGNITE
+  #20  MORPHOUSDT     early=0.552  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  CYPHBUSDT      vol_z=3.5  rank=#26  stage=RUN
+  ASMLBUSDT      vol_z=10.0  rank=#7  stage=IGNITE
+  CUSDT          vol_z=7.2  rank=#93  stage=COOL
+  KORUBUSDT      vol_z=6.7  rank=#66  stage=RUN
+  SOMIUSDT       vol_z=6.1  rank=#1  stage=IGNITE
+  BFUSDUSDT      vol_z=5.2  rank=#123  stage=EXT
+  CYPHBUSDT      vol_z=5.1  rank=#35  stage=RUN
+  CKBUSDT        vol_z=3.0  rank=#65  stage=RUN
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    GASUSDT        IGNITE   0.737   0.709   +2.4%  +13.7%  +26.6%   1.9   3.72
-2    ALGOUSDT       RUN      0.718   0.879  +10.2%  +44.4%  +59.3%   0.7   3.53
-3    BNBUSDT        -        0.685   0.358   +1.4%   +7.6%  +11.3%  -1.0   1.16
-4    SHIBUSDT       -        0.680   0.306   +2.5%  +10.6%  +15.9%  -1.8   1.24
-5    QTUMUSDT       RUN      0.668   0.676   +0.4%  +15.5%  +30.7%   0.2   4.91
-6    ZECUSDT        RUN      0.665   0.651   +0.4%  +46.2%  +11.4%  -0.9   1.18
-7    DOGEUSDT       -        0.663   0.446   +2.8%  +13.9%  +14.7%  -1.1   1.01
-8    XUSDUSDT       RUN      0.663   0.616   +4.6%  +18.7%  +59.4%  -1.4   1.17
-9    HYPEUSDT       -        0.662   0.555   +2.6%  +19.4%  +21.7%  -0.9   1.22
-10   UUSDT          -        0.614   0.586   +4.6%  +18.6%  +59.4%  -0.9   0.94
+1    SOMIUSDT       IGNITE   0.811   0.811  +12.3%  +27.8%  +16.3%   6.1   1.58
+2    GASUSDT        IGNITE   0.747   0.661   +4.0%  +15.5%  +28.6%   2.9   3.72
+3    BCHUSDT        -        0.730   0.525   +1.6%  +15.4%  +14.1%   1.1   1.24
+4    ALGOUSDT       IGNITE   0.721   0.854  +11.7%  +46.4%  +61.5%   2.2   3.53
+5    BNBUSDT        IGNITE   0.699   0.467   +0.1%   +6.2%  +10.0%   1.7   1.16
+6    SHIBUSDT       -        0.698   0.344   +2.4%  +10.4%  +15.7%  -0.0   1.24
+7    ASMLBUSDT      IGNITE   0.677   0.778   +5.5%  +23.3%  +47.0%  10.0   1.48
+8    DOGEUSDT       -        0.675   0.523   +3.8%  +15.0%  +15.7%   0.9   1.01
+9    HYPEUSDT       RUN      0.675   0.622   +6.1%  +23.6%  +26.0%   1.1   1.22
+10   SKHYBUSDT      RUN      0.672   0.558   +0.9%  +37.0%  +54.6%   0.0   1.49
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
