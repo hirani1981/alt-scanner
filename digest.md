@@ -1,79 +1,103 @@
 # Alt Strength Digest - 2026-12-05
 
-**Regime [ALT_LED]:** BTC below trend yet 88% of alts beating it - alt rotation under a weak BTC; watch closely.
+**Regime [ALT_LED]:** BTC below trend yet 86% of alts beating it - alt rotation under a weak BTC; watch closely.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 25/147 above W, 20 above M, 11 above Q, 14 above Y.  BTC -24.7% vs monthly open.
+Breadth: 22/148 above W, 15 above M, 12 above Q, 15 above Y.  BTC -27.6% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
-  ETHUSDT        vol_trend=1.60  10d range=32.4%  days flagged=1
-  WIFUSDT        vol_trend=1.52  10d range=35.3%  days flagged=1
-  NEARUSDT       vol_trend=1.60  10d range=31.6%  days flagged=1
-  HYPEUSDT       vol_trend=1.50  10d range=25.6%  days flagged=1
-  SOMIUSDT       vol_trend=2.53  10d range=19.5%  days flagged=1
-  BEAMXUSDT      vol_trend=1.64  10d range=26.6%  days flagged=1
-  MORPHOUSDT     vol_trend=1.52  10d range=32.9%  days flagged=1
+  HYPEUSDT       vol_trend=1.50  10d range=29.7%  days flagged=1
+  BEAMXUSDT      vol_trend=1.64  10d range=27.8%  days flagged=1
+  WIFUSDT        vol_trend=1.52  10d range=37.5%  days flagged=1
+  NEARUSDT       vol_trend=1.60  10d range=38.5%  days flagged=1
+  ETHUSDT        vol_trend=1.60  10d range=38.9%  days flagged=1
+  SOMIUSDT       vol_trend=2.53  10d range=20.8%  days flagged=1
+  ZKUSDT         vol_trend=1.89  10d range=37.5%  days flagged=1
+  HBARUSDT       vol_trend=1.59  10d range=35.4%  days flagged=1
 
 ## New IGNITE / RS-divergence flags
-  ETHUSDT        RS-divergence  RS_7d=+13.0%  vol_z=0.1
-  TRBUSDT        RS-divergence  RS_7d=+11.9%  vol_z=-0.3
-  BNBUSDT        RS-divergence  RS_7d=+6.4%  vol_z=0.1
-  BFUSDUSDT      RS-divergence  RS_7d=+32.3%  vol_z=-0.2
-  CAKEUSDT       RS-divergence  RS_7d=+10.2%  vol_z=0.3
-  SHIBUSDT       RS-divergence  RS_7d=+11.2%  vol_z=-0.7
-  CKBUSDT        RS-divergence  RS_7d=+82.2%  vol_z=1.0
-  XUSDUSDT       RS-divergence  RS_7d=+32.4%  vol_z=-1.6
-  UUSDT          RS-divergence  RS_7d=+32.4%  vol_z=-0.8
-  USDEUSDT       RS-divergence  RS_7d=+32.3%  vol_z=0.5
-  ZAMAUSDT       RS-divergence  RS_7d=+17.4%  vol_z=-1.2
-  ACTUSDT        RS-divergence  RS_7d=+30.9%  vol_z=0.6
-  LINKUSDT       RS-divergence  RS_7d=+10.6%  vol_z=-0.3
-  SPYBUSDT       RS-divergence  RS_7d=+32.2%  vol_z=-0.3
-  POLUSDT        RS-divergence  RS_7d=+6.3%  vol_z=-0.1
-  TQQQBUSDT      RS-divergence  RS_7d=+33.8%  vol_z=-1.3
-  NVDABUSDT      RS-divergence  RS_7d=+20.0%  vol_z=-0.8
-  LUNCUSDT       RS-divergence  RS_7d=+10.2%  vol_z=-0.6
-  ALGOUSDT       RS-divergence  RS_7d=+80.1%  vol_z=0.9
-  SKHYBUSDT      RS-divergence  RS_7d=+47.3%  vol_z=-1.2
-  EWYBUSDT       RS-divergence  RS_7d=+43.0%  vol_z=-1.3
-  MUBUSDT        RS-divergence  RS_7d=+49.3%  vol_z=-1.6
-  SPCXBUSDT      RS-divergence  RS_7d=+31.1%  vol_z=-1.1
-  NIGHTUSDT      RS-divergence  RS_7d=+18.6%  vol_z=-0.8
+  HYPEUSDT       IGNITE         RS_7d=+29.7%  vol_z=2.7
+  TRBUSDT        IGNITE         RS_7d=+12.7%  vol_z=1.9
+  RWUSDUSDT      IGNITE         RS_7d=+37.5%  vol_z=4.0
+  JSTUSDT        IGNITE         RS_7d=+26.5%  vol_z=4.4
+  CAKEUSDT       IGNITE         RS_7d=+11.3%  vol_z=3.4
+  SHIBUSDT       IGNITE         RS_7d=+14.0%  vol_z=2.0
+  USDEUSDT       IGNITE         RS_7d=+37.4%  vol_z=4.1
+  NEXOUSDT       IGNITE         RS_7d=+8.8%  vol_z=2.6
+  LINKUSDT       IGNITE         RS_7d=+10.1%  vol_z=2.4
+  XLMUSDT        IGNITE         RS_7d=+21.1%  vol_z=3.0
+  TRXUSDT        IGNITE         RS_7d=+17.0%  vol_z=3.7
+  POLUSDT        IGNITE         RS_7d=+6.0%  vol_z=2.0
+  ACTUSDT        IGNITE         RS_7d=+40.6%  vol_z=1.6
+  BEAMXUSDT      RS-divergence  RS_7d=+36.7%  vol_z=-0.0
+  VANAUSDT       RS-divergence  RS_7d=+53.2%  vol_z=0.8
+  UUSDT          RS-divergence  RS_7d=+37.6%  vol_z=0.4
+  SKYUSDT        RS-divergence  RS_7d=+27.5%  vol_z=-0.1
+  ZAMAUSDT       RS-divergence  RS_7d=+18.3%  vol_z=1.5
+  SPYBUSDT       RS-divergence  RS_7d=+36.9%  vol_z=-0.1
+  FFUSDT         RS-divergence  RS_7d=+16.1%  vol_z=0.4
+  TQQQBUSDT      RS-divergence  RS_7d=+38.9%  vol_z=-1.2
+  GRAMUSDT       RS-divergence  RS_7d=+11.9%  vol_z=0.9
+  NVDABUSDT      RS-divergence  RS_7d=+24.0%  vol_z=-0.6
+  LUNCUSDT       RS-divergence  RS_7d=+8.6%  vol_z=-0.2
+  PROMUSDT       RS-divergence  RS_7d=+18.3%  vol_z=-0.4
+  SKHYBUSDT      RS-divergence  RS_7d=+52.7%  vol_z=-1.1
+  CKBUSDT        RS-divergence  RS_7d=+194.4%  vol_z=10.0
+  MUBUSDT        RS-divergence  RS_7d=+55.5%  vol_z=-1.4
+  SPCXBUSDT      RS-divergence  RS_7d=+36.8%  vol_z=-0.8
 
 ## New entrants to the Early top-20
-  #1   ETHUSDT        early=0.845  stage=ACCUM
-  #2   TRBUSDT        early=0.746  stage=-
-  #3   BNBUSDT        early=0.730  stage=-
-  #4   BFUSDUSDT      early=0.682  stage=RUN
-  #5   CAKEUSDT       early=0.678  stage=RUN
-  #6   SHIBUSDT       early=0.672  stage=-
-  #7   CKBUSDT        early=0.664  stage=RUN
-  #8   XUSDUSDT       early=0.647  stage=RUN
-  #9   UUSDT          early=0.629  stage=RUN
-  #10  USDEUSDT       early=0.602  stage=RUN
-  #11  ZAMAUSDT       early=0.583  stage=-
-  #13  ACTUSDT        early=0.577  stage=-
-  #14  LINKUSDT       early=0.572  stage=-
-  #16  POLUSDT        early=0.566  stage=-
-  #18  TQQQBUSDT      early=0.545  stage=-
-  #19  WIFUSDT        early=0.517  stage=ACCUM
-  #20  NEARUSDT       early=0.509  stage=ACCUM
+  #1   HYPEUSDT       early=0.842  stage=IGNITE
+  #2   BEAMXUSDT      early=0.810  stage=ACCUM
+  #3   TRBUSDT        early=0.748  stage=IGNITE
+  #5   JSTUSDT        early=0.716  stage=IGNITE
+  #6   CAKEUSDT       early=0.683  stage=IGNITE
+  #7   VANAUSDT       early=0.678  stage=RUN
+  #8   SHIBUSDT       early=0.676  stage=IGNITE
+  #9   UUSDT          early=0.631  stage=RUN
+  #11  SKYUSDT        early=0.608  stage=-
+  #12  USDEUSDT       early=0.607  stage=IGNITE
+  #13  NEXOUSDT       early=0.595  stage=IGNITE
+  #14  ZAMAUSDT       early=0.594  stage=-
+  #15  LINKUSDT       early=0.584  stage=IGNITE
+  #16  XLMUSDT        early=0.582  stage=IGNITE
+  #17  TRXUSDT        early=0.572  stage=IGNITE
+  #18  POLUSDT        early=0.570  stage=IGNITE
+  #20  FFUSDT         early=0.569  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  COMPUSDT       vol_z=10.0  rank=#126  stage=COOL
+  COMPUSDT       vol_z=10.0  rank=#115  stage=COOL
+  CKBUSDT        vol_z=10.0  rank=#60  stage=EXT
+  ETHUSDT        vol_z=4.6  rank=#28  stage=ACCUM
+  JSTUSDT        vol_z=4.4  rank=#5  stage=IGNITE
+  ALGOUSDT       vol_z=4.4  rank=#81  stage=EXT
+  PENDLEUSDT     vol_z=4.3  rank=#49  stage=-
+  XPLUSDT        vol_z=4.1  rank=#95  stage=-
+  USDEUSDT       vol_z=4.1  rank=#12  stage=IGNITE
+  RWUSDUSDT      vol_z=4.0  rank=#4  stage=IGNITE
+  ZKUSDT         vol_z=3.8  rank=#31  stage=ACCUM
+  TRXUSDT        vol_z=3.7  rank=#17  stage=IGNITE
+  CAKEUSDT       vol_z=3.4  rank=#6  stage=IGNITE
+  STRKUSDT       vol_z=3.4  rank=#141  stage=EXT
+  HBARUSDT       vol_z=3.4  rank=#34  stage=ACCUM
+  AEROUSDT       vol_z=3.2  rank=#48  stage=-
+  IOTAUSDT       vol_z=3.2  rank=#84  stage=-
+  DOGEUSDT       vol_z=3.2  rank=#44  stage=-
+  LTCUSDT        vol_z=3.2  rank=#89  stage=-
+  LUMIAUSDT      vol_z=3.2  rank=#107  stage=-
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    ETHUSDT        ACCUM    0.845   0.514   +0.8%  +13.0%   +6.6%   0.1   1.60
-2    TRBUSDT        -        0.746   0.469   +0.6%  +11.9%  +19.7%  -0.3   2.17
-3    BNBUSDT        -        0.730   0.500   +4.6%   +6.4%   +9.1%   0.1   1.56
-4    BFUSDUSDT      RUN      0.682   0.735   +1.4%  +32.3%  +69.6%  -0.2   1.45
-5    CAKEUSDT       RUN      0.678   0.585   +4.8%  +10.2%  +15.1%   0.3   1.30
-6    SHIBUSDT       -        0.672   0.376   +3.1%  +11.2%  +12.8%  -0.7   1.35
-7    CKBUSDT        RUN      0.664   0.893  +15.7%  +82.2%  +69.3%   1.0   4.11
-8    XUSDUSDT       RUN      0.647   0.528   +1.4%  +32.4%  +69.6%  -1.6   1.31
-9    UUSDT          RUN      0.629   0.593   +1.4%  +32.4%  +69.6%  -0.8   1.18
-10   USDEUSDT       RUN      0.602   0.769   +1.5%  +32.3%  +69.6%   0.5   1.02
+1    HYPEUSDT       IGNITE   0.842   0.624   +1.2%  +29.7%  +36.1%   2.7   1.50
+2    BEAMXUSDT      ACCUM    0.810   0.563   +5.8%  +36.7%  +29.7%  -0.0   1.64
+3    TRBUSDT        IGNITE   0.748   0.492   +1.3%  +12.7%  +20.5%   1.9   2.17
+4    RWUSDUSDT      IGNITE   0.724   0.730   +5.4%  +37.5%  +76.3%   4.0   1.97
+5    JSTUSDT        IGNITE   0.716   0.771   +3.0%  +26.5%  +71.5%   4.4   1.68
+6    CAKEUSDT       IGNITE   0.683   0.598   +5.9%  +11.3%  +16.3%   3.4   1.30
+7    VANAUSDT       RUN      0.678   0.638  +20.9%  +53.2%  +46.3%   0.8   4.13
+8    SHIBUSDT       IGNITE   0.676   0.536   +5.7%  +14.0%  +15.6%   2.0   1.35
+9    UUSDT          RUN      0.631   0.617   +5.4%  +37.6%  +76.3%   0.4   1.18
+10   GOOGLBUSDT     -        0.614   0.453   +5.1%  +40.7%  +77.7%  -1.3   1.10
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
