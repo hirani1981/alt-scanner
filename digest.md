@@ -1,56 +1,56 @@
-# Alt Strength Digest - 2026-12-12
+# Alt Strength Digest - 2026-12-13
 
-**Regime [BTC_LED]:** BTC below trend, 30% of alts beating it - defensive; treat signals with suspicion.
+**Regime [BTC_LED]:** BTC below both vs trend, 41% of alts beating it - neutral; be selective.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 59/132 above W, 32 above M, 12 above Q, 13 above Y.  BTC -20.1% vs monthly open.
+Breadth: 64/110 above W, 21 above M, 9 above Q, 12 above Y.  BTC -19.5% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
-  TSLABUSDT      vol_trend=1.59  10d range=25.7%  days flagged=1
+  PSGUSDT        vol_trend=1.86  10d range=25.6%  days flagged=1
 
 ## New IGNITE / RS-divergence flags
-  TFUELUSDT      IGNITE         RS_7d=+7.2%  vol_z=2.1
-  WINUSDT        RS-divergence  RS_7d=+38.0%  vol_z=-0.2
-  SPKUSDT        RS-divergence  RS_7d=+0.0%  vol_z=0.1
+  KAIAUSDT       IGNITE         RS_7d=+9.4%  vol_z=2.8
+  SPKUSDT        RS-divergence  RS_7d=+7.9%  vol_z=-1.4
+  CAKEUSDT       RS-divergence  RS_7d=+0.6%  vol_z=-1.2
+  WINUSDT        RS-divergence  RS_7d=+52.9%  vol_z=-0.3
 
 ## New entrants to the Early top-20
-  #1   WINUSDT        early=0.716  stage=RUN
-  #2   SPKUSDT        early=0.682  stage=RUN
-  #3   TFUELUSDT      early=0.543  stage=IGNITE
-  #4   APEUSDT        early=0.450  stage=-
-  #5   TSLABUSDT      early=0.409  stage=ACCUM
-  #6   ENAUSDT        early=0.408  stage=RUN
-  #7   JOEUSDT        early=0.400  stage=RUN
-  #8   NOMUSDT        early=0.395  stage=RUN
-  #9   ALLOUSDT       early=0.395  stage=RUN
-  #10  NMRUSDT        early=0.389  stage=RUN
-  #11  COINBUSDT      early=0.388  stage=RUN
-  #12  UMAUSDT        early=0.387  stage=-
-  #13  MOVRUSDT       early=0.379  stage=-
-  #14  AEROUSDT       early=0.379  stage=-
-  #15  FFUSDT         early=0.374  stage=-
-  #16  LITEBUSDT      early=0.372  stage=COOL
-  #17  SYNUSDT        early=0.371  stage=-
-  #18  PORTOUSDT      early=0.362  stage=COOL
-  #19  ZKPUSDT        early=0.360  stage=-
-  #20  LUMIAUSDT      early=0.356  stage=-
+  #1   SPKUSDT        early=0.688  stage=RUN
+  #2   CAKEUSDT       early=0.568  stage=-
+  #3   KAIAUSDT       early=0.535  stage=IGNITE
+  #4   PSGUSDT        early=0.479  stage=ACCUM
+  #5   APEUSDT        early=0.457  stage=-
+  #6   ENAUSDT        early=0.401  stage=-
+  #7   BARDUSDT       early=0.400  stage=-
+  #8   JOEUSDT        early=0.393  stage=RUN
+  #9   NMRUSDT        early=0.387  stage=RUN
+  #10  ALLOUSDT       early=0.386  stage=RUN
+  #11  DYMUSDT        early=0.381  stage=-
+  #12  TNSRUSDT       early=0.377  stage=-
+  #13  OGUSDT         early=0.372  stage=-
+  #14  SANTOSUSDT     early=0.370  stage=-
+  #15  MOVRUSDT       early=0.370  stage=-
+  #16  ALPINEUSDT     early=0.363  stage=-
+  #17  ZKCUSDT        early=0.362  stage=-
+  #18  FFUSDT         early=0.361  stage=-
+  #19  WINUSDT        early=0.353  stage=EXT
+  #20  SAGAUSDT       early=0.352  stage=RUN
 
 ## Volume surge alerts (vol_z >= 3.0)
-  KITEUSDT       vol_z=8.2  rank=#37  stage=-
-  JOEUSDT        vol_z=3.8  rank=#7  stage=RUN
+  AXLUSDT        vol_z=3.1  rank=#35  stage=-
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    WINUSDT        RUN      0.716   0.890   +3.5%  +38.0%  +44.2%  -0.2   4.51
-2    SPKUSDT        RUN      0.682   0.744   +0.1%   +0.0%  +17.4%   0.1   0.80
-3    TFUELUSDT      IGNITE   0.543   0.786  +10.7%   +7.2%  +32.1%   2.1   0.28
-4    APEUSDT        -        0.450   0.627   -0.0%  +39.4%  -19.4%  -0.5   2.38
-5    TSLABUSDT      ACCUM    0.409   0.306   -1.0%  -22.1%  +31.9%  -1.4   1.59
-6    ENAUSDT        RUN      0.408   0.594   +1.3%   +1.2%   +5.8%  -0.8   1.40
-7    JOEUSDT        RUN      0.400   0.830   +7.1%  +22.4%  +15.8%   3.8   3.17
-8    NOMUSDT        RUN      0.395   0.584   -5.8%  +12.1%  +10.3%  -0.6   2.25
-9    ALLOUSDT       RUN      0.395   0.856   +7.9%  +36.2%  +34.1%   0.0   3.89
-10   NMRUSDT        RUN      0.389   0.739   -2.6%  +23.6%  +35.2%  -0.1   4.17
+1    SPKUSDT        RUN      0.688   0.610   +2.9%   +7.9%  +18.2%  -1.4   0.91
+2    CAKEUSDT       -        0.568   0.561   +2.6%   +0.6%  +19.0%  -1.2   0.55
+3    KAIAUSDT       IGNITE   0.535   0.803  +15.0%   +9.4%  +26.7%   2.8   0.59
+4    PSGUSDT        ACCUM    0.479   0.548   -0.8%   +1.0%  +13.3%  -0.8   1.86
+5    APEUSDT        -        0.457   0.520   -1.0%  +33.6%  -23.2%  -0.9   2.43
+6    ENAUSDT        -        0.401   0.480   +0.7%   +3.8%   +4.2%  -1.5   1.50
+7    BARDUSDT       -        0.400   0.611   -5.5%  +27.2%  -22.7%  -0.5   1.72
+8    JOEUSDT        RUN      0.393   0.760   -4.4%  +30.8%  +23.1%   0.8   4.06
+9    NMRUSDT        RUN      0.387   0.720   -4.8%  +22.5%  +28.9%  -0.4   4.27
+10   ALLOUSDT       RUN      0.386   0.795   -2.4%  +37.0%  +31.6%  -0.4   4.02
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
