@@ -1,88 +1,63 @@
-# Alt Strength Digest - 2026-12-16
+# Alt Strength Digest - 2026-12-17
 
-**Regime [ALT_LED]:** BTC below trend yet 83% of alts beating it - alt rotation under a weak BTC; watch closely.
+**Regime [ALT_LED]:** BTC below trend yet 77% of alts beating it - alt rotation under a weak BTC; watch closely.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 56/147 above W, 39 above M, 13 above Q, 14 above Y.  BTC -26.5% vs monthly open.
+Breadth: 79/147 above W, 38 above M, 11 above Q, 12 above Y.  BTC -24.4% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
   none
 
 ## New IGNITE / RS-divergence flags
-  CFXUSDT        IGNITE         RS_7d=+28.1%  vol_z=7.5
-  BANANAS31USDT  IGNITE         RS_7d=+22.2%  vol_z=2.7
-  VTHOUSDT       IGNITE         RS_7d=+16.4%  vol_z=10.0
-  FLOKIUSDT      IGNITE         RS_7d=+18.4%  vol_z=6.8
-  SPKUSDT        RS-divergence  RS_7d=+29.9%  vol_z=0.6
-  ALLOUSDT       RS-divergence  RS_7d=+5.5%  vol_z=-0.2
-  AAVEUSDT       RS-divergence  RS_7d=+5.7%  vol_z=-0.5
-  TRXUSDT        RS-divergence  RS_7d=+18.5%  vol_z=0.5
-  KAIAUSDT       RS-divergence  RS_7d=+32.0%  vol_z=1.5
-  AVGOBUSDT      RS-divergence  RS_7d=+26.8%  vol_z=0.4
-  HYPEUSDT       RS-divergence  RS_7d=+11.8%  vol_z=-0.7
-  MUUBUSDT       RS-divergence  RS_7d=+27.8%  vol_z=0.7
-  ORCLBUSDT      RS-divergence  RS_7d=+27.6%  vol_z=1.0
-  AVAXUSDT       RS-divergence  RS_7d=+11.3%  vol_z=-0.7
-  SPCXBUSDT      RS-divergence  RS_7d=+22.0%  vol_z=0.0
-  CAKEUSDT       RS-divergence  RS_7d=+14.5%  vol_z=-0.6
-  PEPEUSDT       RS-divergence  RS_7d=+13.2%  vol_z=-0.4
-  TAOUSDT        RS-divergence  RS_7d=+13.9%  vol_z=-0.6
-  MUBUSDT        RS-divergence  RS_7d=+24.7%  vol_z=-0.9
-  PROMUSDT       RS-divergence  RS_7d=+3.8%  vol_z=0.5
-  INITUSDT       RS-divergence  RS_7d=+30.7%  vol_z=0.1
-  LITEBUSDT      RS-divergence  RS_7d=+21.5%  vol_z=0.3
-  SENTUSDT       RS-divergence  RS_7d=+23.0%  vol_z=0.4
-  CBRSBUSDT      RS-divergence  RS_7d=+36.2%  vol_z=0.8
-  SNXXBUSDT      RS-divergence  RS_7d=+4.8%  vol_z=0.0
+  AAVEUSDT       RS-divergence  RS_7d=+5.2%  vol_z=-1.6
+  AVAXUSDT       RS-divergence  RS_7d=+9.1%  vol_z=-1.3
+  HYPEUSDT       RS-divergence  RS_7d=+13.1%  vol_z=-1.1
+  TAOUSDT        RS-divergence  RS_7d=+13.0%  vol_z=-1.6
+  PEPEUSDT       RS-divergence  RS_7d=+9.2%  vol_z=-0.9
+  LITEBUSDT      RS-divergence  RS_7d=+24.2%  vol_z=-1.4
+  BONKUSDT       RS-divergence  RS_7d=+4.7%  vol_z=-1.3
+  DOGSUSDT       RS-divergence  RS_7d=+10.0%  vol_z=1.2
+  INITUSDT       RS-divergence  RS_7d=+51.9%  vol_z=-0.6
+  NOTUSDT        RS-divergence  RS_7d=+69.5%  vol_z=10.0
+  SNXXBUSDT      RS-divergence  RS_7d=+29.3%  vol_z=-1.3
 
 ## New entrants to the Early top-20
-  #1   SPKUSDT        early=0.731  stage=RUN
-  #2   ALLOUSDT       early=0.720  stage=-
-  #3   AAVEUSDT       early=0.711  stage=-
-  #4   CFXUSDT        early=0.708  stage=IGNITE
-  #5   BANANAS31USDT  early=0.706  stage=IGNITE
-  #6   TRXUSDT        early=0.704  stage=RUN
-  #7   KAIAUSDT       early=0.700  stage=-
-  #8   AVGOBUSDT      early=0.686  stage=RUN
-  #9   HYPEUSDT       early=0.680  stage=-
-  #11  ORCLBUSDT      early=0.677  stage=-
-  #12  AVAXUSDT       early=0.659  stage=-
-  #13  SPCXBUSDT      early=0.655  stage=RUN
-  #14  CAKEUSDT       early=0.643  stage=-
-  #15  VTHOUSDT       early=0.632  stage=IGNITE
-  #16  PEPEUSDT       early=0.630  stage=-
-  #17  TAOUSDT        early=0.618  stage=-
-  #18  FLOKIUSDT      early=0.614  stage=IGNITE
-  #19  MUBUSDT        early=0.572  stage=-
-  #20  PROMUSDT       early=0.479  stage=-
+  #1   AAVEUSDT       early=0.704  stage=-
+  #2   AVAXUSDT       early=0.669  stage=-
+  #3   HYPEUSDT       early=0.647  stage=RUN
+  #4   TAOUSDT        early=0.619  stage=-
+  #5   PEPEUSDT       early=0.608  stage=RUN
+  #6   LITEBUSDT      early=0.582  stage=-
+  #7   BONKUSDT       early=0.570  stage=-
+  #8   DOGSUSDT       early=0.488  stage=-
+  #9   CFGUSDT        early=0.451  stage=RUN
+  #10  GIGGLEUSDT     early=0.417  stage=RUN
+  #11  BANKUSDT       early=0.413  stage=-
+  #12  ETCUSDT        early=0.402  stage=-
+  #13  REDUSDT        early=0.392  stage=-
+  #14  ARKUSDT        early=0.392  stage=RUN
+  #15  BEAMXUSDT      early=0.387  stage=-
+  #16  BARDUSDT       early=0.383  stage=RUN
+  #17  PORTOUSDT      early=0.383  stage=RUN
+  #18  LSKUSDT        early=0.381  stage=RUN
+  #19  AEROUSDT       early=0.379  stage=-
+  #20  VTHOUSDT       early=0.373  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  VTHOUSDT       vol_z=10.0  rank=#15  stage=IGNITE
-  REDUSDT        vol_z=10.0  rank=#34  stage=-
-  RVNUSDT        vol_z=10.0  rank=#70  stage=-
-  IMXUSDT        vol_z=10.0  rank=#73  stage=-
-  FRAXUSDT       vol_z=8.4  rank=#135  stage=EXT
-  CFXUSDT        vol_z=7.5  rank=#4  stage=IGNITE
-  FLOKIUSDT      vol_z=6.8  rank=#18  stage=IGNITE
-  CATIUSDT       vol_z=6.3  rank=#140  stage=-
-  RKLBBUSDT      vol_z=5.7  rank=#46  stage=-
-  LUMIAUSDT      vol_z=5.1  rank=#40  stage=-
-  DRAMBUSDT      vol_z=3.7  rank=#61  stage=-
-  BEAMXUSDT      vol_z=3.4  rank=#44  stage=RUN
-  CRWVBUSDT      vol_z=3.0  rank=#79  stage=-
+  NOTUSDT        vol_z=10.0  rank=#56  stage=EXT
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    SPKUSDT        RUN      0.731   0.754   +2.6%  +29.9%  +46.7%   0.6   1.19
-2    ALLOUSDT       -        0.720   0.571   +2.0%   +5.5%  +46.2%  -0.2   1.17
-3    AAVEUSDT       -        0.711   0.304   +0.2%   +5.7%  +16.0%  -0.5   0.73
-4    CFXUSDT        IGNITE   0.708   0.806  +13.4%  +28.1%  +39.7%   7.5   2.64
-5    BANANAS31USDT  IGNITE   0.706   0.811   +6.0%  +22.2%  +50.7%   2.7   1.12
-6    TRXUSDT        RUN      0.704   0.642   +1.3%  +18.5%  +35.7%   0.5   0.98
-7    KAIAUSDT       -        0.700   0.751   +2.9%  +32.0%  +41.0%   1.5   2.32
-8    AVGOBUSDT      RUN      0.686   0.781   +5.0%  +26.8%  +60.9%   0.4   0.88
-9    HYPEUSDT       -        0.680   0.385   +1.8%  +11.8%  +32.7%  -0.7   0.88
-10   MUUBUSDT       RUN      0.679   0.810  +18.4%  +27.8%  +56.8%   0.7   1.28
+1    AAVEUSDT       -        0.704   0.380   +3.1%   +5.2%  +16.4%  -1.6   0.77
+2    AVAXUSDT       -        0.669   0.474   +0.6%   +9.1%  +15.6%  -1.3   0.68
+3    HYPEUSDT       RUN      0.647   0.571   +0.5%  +13.1%  +34.7%  -1.1   0.85
+4    TAOUSDT        -        0.619   0.429   +1.7%  +13.0%  +14.6%  -1.6   0.75
+5    PEPEUSDT       RUN      0.608   0.676   +2.8%   +9.2%  +44.1%  -0.9   0.58
+6    LITEBUSDT      -        0.582   0.570   +0.1%  +24.2%  +59.0%  -1.4   0.70
+7    BONKUSDT       -        0.570   0.407   +1.5%   +4.7%  +12.4%  -1.3   0.56
+8    DOGSUSDT       -        0.488   0.744   +9.7%  +10.0%  +17.2%   1.2   0.27
+9    CFGUSDT        RUN      0.451   0.668   +1.7%  +23.3%   +1.5%  -0.5   1.93
+10   GIGGLEUSDT     RUN      0.417   0.625   +1.8%  +15.0%   +8.3%  -0.6   2.24
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
