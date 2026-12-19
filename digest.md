@@ -1,60 +1,65 @@
 # Alt Strength Digest - 2026-12-19
 
-**Regime [ALT_LED]:** BTC below trend yet 85% of alts beating it - alt rotation under a weak BTC; watch closely.
+**Regime [ALT_LED]:** BTC below trend yet 86% of alts beating it - alt rotation under a weak BTC; watch closely.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 108/131 above W, 40 above M, 12 above Q, 13 above Y.  BTC -21.2% vs monthly open.
+Breadth: 107/133 above W, 46 above M, 14 above Q, 13 above Y.  BTC -20.9% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
   none
 
 ## New IGNITE / RS-divergence flags
-  IQUSDT         IGNITE         RS_7d=+26.6%  vol_z=10.0
-  ETCUSDT        RS-divergence  RS_7d=+10.1%  vol_z=-0.7
-  MORPHOUSDT     RS-divergence  RS_7d=+27.2%  vol_z=-1.0
-  TAOUSDT        RS-divergence  RS_7d=+18.6%  vol_z=-1.5
-  ALLOUSDT       RS-divergence  RS_7d=+23.0%  vol_z=-0.4
-  ADAUSDT        RS-divergence  RS_7d=+10.9%  vol_z=-1.2
-  PEPEUSDT       RS-divergence  RS_7d=+18.6%  vol_z=-0.9
-  ETHUSDT        RS-divergence  RS_7d=+8.2%  vol_z=-1.0
+  IQUSDT         IGNITE         RS_7d=+27.7%  vol_z=10.0
+  FLOKIUSDT      RS-divergence  RS_7d=+16.5%  vol_z=0.0
+  ETCUSDT        RS-divergence  RS_7d=+9.5%  vol_z=-0.5
+  MORPHOUSDT     RS-divergence  RS_7d=+31.9%  vol_z=0.7
+  BONKUSDT       RS-divergence  RS_7d=+9.0%  vol_z=-0.9
+  ALLOUSDT       RS-divergence  RS_7d=+27.9%  vol_z=-0.2
+  PEPEUSDT       RS-divergence  RS_7d=+19.6%  vol_z=-0.4
+  TAOUSDT        RS-divergence  RS_7d=+23.2%  vol_z=-0.9
+  ETHUSDT        RS-divergence  RS_7d=+8.3%  vol_z=-0.8
+  ARUSDT         RS-divergence  RS_7d=+15.4%  vol_z=-0.2
+  VETUSDT        RS-divergence  RS_7d=+11.7%  vol_z=0.3
+  SUIUSDT        RS-divergence  RS_7d=+7.3%  vol_z=-0.9
 
 ## New entrants to the Early top-20
-  #1   ETCUSDT        early=0.689  stage=RUN
-  #2   MORPHOUSDT     early=0.685  stage=RUN
-  #3   TAOUSDT        early=0.640  stage=-
-  #4   ALLOUSDT       early=0.634  stage=RUN
-  #5   ADAUSDT        early=0.628  stage=-
-  #6   PEPEUSDT       early=0.625  stage=RUN
-  #7   ETHUSDT        early=0.602  stage=-
-  #8   IQUSDT         early=0.584  stage=IGNITE
-  #9   ARKUSDT        early=0.415  stage=RUN
-  #10  TRUMPUSDT      early=0.389  stage=RUN
-  #11  CFXUSDT        early=0.388  stage=RUN
-  #12  EIGENUSDT      early=0.385  stage=-
-  #13  SNDKBUSDT      early=0.383  stage=-
-  #14  IOUSDT         early=0.376  stage=RUN
-  #15  BARDUSDT       early=0.365  stage=RUN
-  #16  FFUSDT         early=0.363  stage=-
-  #17  AEROUSDT       early=0.362  stage=RUN
-  #18  NOTUSDT        early=0.361  stage=RUN
-  #19  TIAUSDT        early=0.356  stage=-
-  #20  FLOKIUSDT      early=0.352  stage=RUN
+  #1   FLOKIUSDT      early=0.697  stage=RUN
+  #2   ETCUSDT        early=0.693  stage=RUN
+  #3   MORPHOUSDT     early=0.677  stage=RUN
+  #4   BONKUSDT       early=0.636  stage=-
+  #5   ALLOUSDT       early=0.634  stage=RUN
+  #6   PEPEUSDT       early=0.627  stage=RUN
+  #7   TAOUSDT        early=0.617  stage=RUN
+  #8   ETHUSDT        early=0.600  stage=-
+  #9   IQUSDT         early=0.586  stage=IGNITE
+  #10  ARUSDT         early=0.559  stage=RUN
+  #11  VETUSDT        early=0.543  stage=-
+  #12  SUIUSDT        early=0.525  stage=-
+  #13  ARKUSDT        early=0.422  stage=RUN
+  #14  TRUMPUSDT      early=0.390  stage=-
+  #15  CFXUSDT        early=0.389  stage=RUN
+  #16  EIGENUSDT      early=0.384  stage=-
+  #17  SNDKBUSDT      early=0.380  stage=-
+  #18  IOUSDT         early=0.378  stage=RUN
+  #19  BARDUSDT       early=0.373  stage=RUN
+  #20  MEGAUSDT       early=0.366  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  IQUSDT         vol_z=10.0  rank=#8  stage=IGNITE
+  IQUSDT         vol_z=10.0  rank=#9  stage=IGNITE
+  VIRTUALUSDT    vol_z=4.3  rank=#35  stage=RUN
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    ETCUSDT        RUN      0.689   0.607   +0.7%  +10.1%  +14.4%  -0.7   0.86
-2    MORPHOUSDT     RUN      0.685   0.771   +3.3%  +27.2%  +30.2%  -1.0   1.18
-3    TAOUSDT        -        0.640   0.468   +2.5%  +18.6%  +18.6%  -1.5   0.90
-4    ALLOUSDT       RUN      0.634   0.865   +1.2%  +23.0%  +57.4%  -0.4   0.81
-5    ADAUSDT        -        0.628   0.526   +0.3%  +10.9%  +17.4%  -1.2   0.82
-6    PEPEUSDT       RUN      0.625   0.762   +1.5%  +18.6%  +46.8%  -0.9   0.78
-7    ETHUSDT        -        0.602   0.510   +0.0%   +8.2%  +16.9%  -1.0   0.76
-8    IQUSDT         IGNITE   0.584   0.878  +20.9%  +26.6%  +47.8%  10.0   0.56
-9    ARKUSDT        RUN      0.415   0.750   -1.3%  +21.6%  +24.7%  -0.4   4.44
-10   TRUMPUSDT      RUN      0.389   0.548   -0.1%   +7.9%   +9.3%  -0.9   1.23
+1    FLOKIUSDT      RUN      0.697   0.702   +0.7%  +16.5%  +23.1%   0.0   3.14
+2    ETCUSDT        RUN      0.693   0.575   +0.2%   +9.5%  +13.8%  -0.5   0.86
+3    MORPHOUSDT     RUN      0.677   0.894   +7.1%  +31.9%  +35.0%   0.7   1.18
+4    BONKUSDT       -        0.636   0.474   +0.5%   +9.0%  +16.1%  -0.9   0.86
+5    ALLOUSDT       RUN      0.634   0.858   +5.3%  +27.9%  +63.7%  -0.2   0.81
+6    PEPEUSDT       RUN      0.627   0.806   +2.4%  +19.6%  +48.1%  -0.4   0.78
+7    TAOUSDT        RUN      0.617   0.622   +6.5%  +23.2%  +23.3%  -0.9   0.90
+8    ETHUSDT        -        0.600   0.504   +0.0%   +8.3%  +16.9%  -0.8   0.76
+9    IQUSDT         IGNITE   0.586   0.875  +22.0%  +27.7%  +49.1%  10.0   0.56
+10   ARUSDT         RUN      0.559   0.678   +8.1%  +15.4%  +17.1%  -0.2   0.59
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
