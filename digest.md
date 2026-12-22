@@ -2,61 +2,63 @@
 
 **Regime [ALT_LED]:** BTC below trend yet 82% of alts beating it - alt rotation under a weak BTC; watch closely.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 26/137 above W, 40 above M, 17 above Q, 14 above Y.  BTC -24.2% vs monthly open.
+Breadth: 32/130 above W, 36 above M, 18 above Q, 14 above Y.  BTC -24.4% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
   none
 
 ## New IGNITE / RS-divergence flags
-  ARPAUSDT       IGNITE         RS_7d=+7.6%  vol_z=2.6
-  KATUSDT        IGNITE         RS_7d=+24.6%  vol_z=3.0
-  MAGICUSDT      RS-divergence  RS_7d=+4.3%  vol_z=0.3
-  HYPEUSDT       RS-divergence  RS_7d=+10.7%  vol_z=-0.8
-  ORCLBUSDT      RS-divergence  RS_7d=+22.7%  vol_z=1.3
-  CAKEUSDT       RS-divergence  RS_7d=+5.2%  vol_z=-0.4
-  TQQQBUSDT      RS-divergence  RS_7d=+22.0%  vol_z=-0.7
-  NVDABUSDT      RS-divergence  RS_7d=+17.0%  vol_z=-0.5
+  KATUSDT        IGNITE         RS_7d=+24.0%  vol_z=4.5
+  BTTCUSDT       IGNITE         RS_7d=+6.9%  vol_z=1.6
+  ORCLBUSDT      RS-divergence  RS_7d=+23.2%  vol_z=1.4
+  CAKEUSDT       RS-divergence  RS_7d=+5.5%  vol_z=-0.3
+  SPCXBUSDT      RS-divergence  RS_7d=+7.1%  vol_z=-0.8
+  COINBUSDT      RS-divergence  RS_7d=+5.6%  vol_z=-0.3
+  TQQQBUSDT      RS-divergence  RS_7d=+23.6%  vol_z=-0.6
+  NVDABUSDT      RS-divergence  RS_7d=+16.7%  vol_z=-0.4
 
 ## New entrants to the Early top-20
-  #1   MAGICUSDT      early=0.725  stage=RUN
-  #2   ARPAUSDT       early=0.683  stage=IGNITE
-  #3   HYPEUSDT       early=0.655  stage=-
-  #4   ORCLBUSDT      early=0.636  stage=RUN
-  #5   CAKEUSDT       early=0.633  stage=-
-  #7   TQQQBUSDT      early=0.560  stage=RUN
-  #8   NVDABUSDT      early=0.557  stage=RUN
-  #9   KATUSDT        early=0.520  stage=IGNITE
-  #10  MMTUSDT        early=0.492  stage=RUN
-  #11  BARDUSDT       early=0.447  stage=-
-  #12  EIGENUSDT      early=0.443  stage=-
-  #13  VIRTUALUSDT    early=0.411  stage=-
-  #14  LUNAUSDT       early=0.407  stage=-
-  #15  FFUSDT         early=0.406  stage=-
-  #16  TWTUSDT        early=0.397  stage=-
-  #17  BTTCUSDT       early=0.386  stage=-
-  #18  FILUSDT        early=0.385  stage=-
-  #19  NOTUSDT        early=0.384  stage=RUN
-  #20  AEROUSDT       early=0.381  stage=-
+  #1   KATUSDT        early=0.661  stage=IGNITE
+  #2   ORCLBUSDT      early=0.645  stage=RUN
+  #3   CAKEUSDT       early=0.643  stage=-
+  #4   SPCXBUSDT      early=0.601  stage=-
+  #5   COINBUSDT      early=0.559  stage=-
+  #6   TQQQBUSDT      early=0.558  stage=RUN
+  #7   NVDABUSDT      early=0.554  stage=RUN
+  #8   MMTUSDT        early=0.498  stage=-
+  #9   BTTCUSDT       early=0.445  stage=IGNITE
+  #10  EIGENUSDT      early=0.442  stage=-
+  #11  LUNAUSDT       early=0.412  stage=-
+  #12  FFUSDT         early=0.399  stage=-
+  #13  SKYUSDT        early=0.385  stage=-
+  #14  FILUSDT        early=0.384  stage=-
+  #15  NOTUSDT        early=0.383  stage=RUN
+  #16  AEROUSDT       early=0.382  stage=-
+  #17  DODOUSDT       early=0.376  stage=RUN
+  #18  ENAUSDT        early=0.373  stage=RUN
+  #20  MORPHOUSDT     early=0.365  stage=RUN
 
 ## Volume surge alerts (vol_z >= 3.0)
-  HOMEUSDT       vol_z=10.0  rank=#105  stage=EXT
-  HUMAUSDT       vol_z=5.6  rank=#89  stage=-
-  ONDOUSDT       vol_z=3.9  rank=#43  stage=-
-  FRAXUSDT       vol_z=3.4  rank=#67  stage=EXT
+  HOMEUSDT       vol_z=10.0  rank=#79  stage=EXT
+  HUMAUSDT       vol_z=7.1  rank=#19  stage=-
+  ONDOUSDT       vol_z=5.6  rank=#34  stage=-
+  KATUSDT        vol_z=4.5  rank=#1  stage=IGNITE
+  FRAXUSDT       vol_z=3.9  rank=#65  stage=EXT
+  PHAUSDT        vol_z=3.3  rank=#29  stage=-
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    MAGICUSDT      RUN      0.725   0.640   +0.2%   +4.3%  +56.8%   0.3   1.57
-2    ARPAUSDT       IGNITE   0.683   0.606   +0.7%   +7.6%  +18.6%   2.6   1.37
-3    HYPEUSDT       -        0.655   0.480   +1.9%  +10.7%  +44.7%  -0.8   0.78
-4    ORCLBUSDT      RUN      0.636   0.822   +3.6%  +22.7%  +55.4%   1.3   0.80
-5    CAKEUSDT       -        0.633   0.455   +1.7%   +5.2%  +26.7%  -0.4   0.52
-6    GOOGLBUSDT     RUN      0.566   0.713   +6.6%  +11.8%  +43.8%   0.0   0.53
-7    TQQQBUSDT      RUN      0.560   0.620   +2.7%  +22.0%  +65.5%  -0.7   0.71
-8    NVDABUSDT      RUN      0.557   0.636   +4.7%  +17.0%  +45.9%  -0.5   0.63
-9    KATUSDT        IGNITE   0.520   0.774  +29.5%  +24.6%  +17.4%   3.0   0.44
-10   MMTUSDT        RUN      0.492   0.655   +3.9%  +29.5%  -14.3%  -0.1   2.02
+1    KATUSDT        IGNITE   0.661   0.771  +28.9%  +24.0%  +16.9%   4.5   1.33
+2    ORCLBUSDT      RUN      0.645   0.812   +4.0%  +23.2%  +56.0%   1.4   0.78
+3    CAKEUSDT       -        0.643   0.424   +2.0%   +5.5%  +27.1%  -0.3   0.56
+4    SPCXBUSDT      -        0.601   0.463   +2.2%   +7.1%  +57.4%  -0.8   0.47
+5    COINBUSDT      -        0.559   0.505   +5.4%   +5.6%  +24.9%  -0.3   0.57
+6    TQQQBUSDT      RUN      0.558   0.643   +4.0%  +23.6%  +67.6%  -0.6   0.66
+7    NVDABUSDT      RUN      0.554   0.599   +4.4%  +16.7%  +45.5%  -0.4   0.57
+8    MMTUSDT        -        0.498   0.566   +0.9%  +25.8%  -16.8%   0.0   2.18
+9    BTTCUSDT       IGNITE   0.445   0.820   +8.5%   +6.9%  +72.5%   1.6   1.12
+10   EIGENUSDT      -        0.442   0.435   -5.4%  +19.3%  -15.2%  -0.2   1.83
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
