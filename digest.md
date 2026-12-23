@@ -1,8 +1,8 @@
-# Alt Strength Digest - 2026-12-22
+# Alt Strength Digest - 2026-12-23
 
-**Regime [BTC_LED]:** BTC mixed vs trend, 45% of alts beating it - neutral; be selective.
+**Regime [BTC_LED]:** BTC mixed vs trend, 33% of alts beating it - neutral; be selective.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 70/136 above W, 29 above M, 12 above Q, 12 above Y.  BTC -18.9% vs monthly open.
+Breadth: 51/144 above W, 28 above M, 12 above Q, 11 above Y.  BTC -20.8% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
   none
@@ -11,46 +11,37 @@ Breadth: 70/136 above W, 29 above M, 12 above Q, 12 above Y.  BTC -18.9% vs mont
   none
 
 ## New entrants to the Early top-20
-  #2   VIRTUALUSDT    early=0.452  stage=-
-  #5   FOGOUSDT       early=0.398  stage=RUN
-  #6   PHAUSDT        early=0.398  stage=RUN
-  #7   EGLDUSDT       early=0.396  stage=RUN
-  #8   BANKUSDT       early=0.394  stage=RUN
-  #10  RESOLVUSDT     early=0.387  stage=-
-  #11  GALAUSDT       early=0.382  stage=-
-  #12  ONDOUSDT       early=0.382  stage=-
-  #14  ARUSDT         early=0.376  stage=-
-  #17  WLDUSDT        early=0.366  stage=RUN
-  #18  CRVUSDT        early=0.365  stage=-
-  #19  ETHUSDT        early=0.362  stage=-
-  #20  COOKIEUSDT     early=0.358  stage=-
+  #3   BMTUSDT        early=0.466  stage=-
+  #4   GTCUSDT        early=0.446  stage=-
+  #5   PHAUSDT        early=0.431  stage=RUN
+  #6   ENSOUSDT       early=0.424  stage=-
+  #7   BANKUSDT       early=0.423  stage=RUN
+  #9   FOGOUSDT       early=0.415  stage=RUN
+  #11  RESOLVUSDT     early=0.400  stage=-
+  #12  ONDOUSDT       early=0.391  stage=-
+  #13  GALAUSDT       early=0.389  stage=-
+  #14  EGLDUSDT       early=0.389  stage=RUN
+  #15  TOWNSUSDT      early=0.387  stage=-
+  #17  WLDUSDT        early=0.364  stage=-
+  #19  FLUXUSDT       early=0.357  stage=-
+  #20  STXUSDT        early=0.357  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  BMTUSDT        vol_z=10.0  rank=#53  stage=-
-  GTCUSDT        vol_z=9.7  rank=#21  stage=-
-  TOWNSUSDT      vol_z=8.4  rank=#82  stage=-
-  FLUXUSDT       vol_z=7.3  rank=#105  stage=COOL
-  SPELLUSDT      vol_z=4.8  rank=#38  stage=COOL
-  LAYERUSDT      vol_z=4.5  rank=#111  stage=COOL
-  STOUSDT        vol_z=3.8  rank=#106  stage=COOL
-  UUSDT          vol_z=3.5  rank=#61  stage=COOL
-  HOMEUSDT       vol_z=3.2  rank=#55  stage=EXT
-  BANKUSDT       vol_z=3.1  rank=#8  stage=RUN
-  FORMUSDT       vol_z=3.0  rank=#43  stage=COOL
+  none
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    MMTUSDT        -        0.505   0.520   +0.1%  +22.1%  -18.1%  -0.4   2.18
-2    VIRTUALUSDT    -        0.452   0.399   -3.0%  +10.5%   -0.1%  -0.5   1.53
-3    HUMAUSDT       -        0.450   0.560   -2.6%   +4.2%  -19.9%   0.6   1.39
-4    FILUSDT        -        0.416   0.490   -4.3%  +12.5%   +9.9%  -0.3   1.15
-5    FOGOUSDT       RUN      0.398   0.623   -7.6%   +7.6%   +6.0%   1.4   1.00
-6    PHAUSDT        RUN      0.398   0.655   -4.8%  +10.6%  +16.1%   0.8   2.23
-7    EGLDUSDT       RUN      0.396   0.663   -6.2%  +23.3%  +31.5%   0.2   4.50
-8    BANKUSDT       RUN      0.394   0.733  +13.1%   +7.4%  +11.2%   3.1   0.87
-9    AEROUSDT       -        0.394   0.539   -5.1%  +13.2%  +16.8%  -0.2   0.97
-10   RESOLVUSDT     -        0.387   0.289  -19.8%  -22.2%  -26.1%   0.7   3.59
+1    MMTUSDT        RUN      0.501   0.685   +4.3%  +21.7%  -11.3%  -0.7   2.26
+2    HUMAUSDT       -        0.473   0.504   -1.0%   +1.7%  -22.0%  -0.7   1.66
+3    BMTUSDT        -        0.466   0.597   -3.9%   +5.4%   -6.0%  -0.2   2.35
+4    GTCUSDT        -        0.446   0.627   -2.7%   +5.9%   -2.1%  -0.5   1.88
+5    PHAUSDT        RUN      0.431   0.602   -2.0%  +11.2%   +9.6%  -0.5   2.43
+6    ENSOUSDT       -        0.424   0.548   +0.5%   +1.7%   -1.9%  -0.9   1.23
+7    BANKUSDT       RUN      0.423   0.705   -0.5%  +11.6%  +10.7%  -0.4   1.52
+8    KATUSDT        -        0.416   0.696   +7.4%   +7.2%   +2.6%  -0.5   1.55
+9    FOGOUSDT       RUN      0.415   0.537   -2.2%   +9.1%   +6.5%  -1.0   1.28
+10   FILUSDT        -        0.408   0.360   -1.8%   +4.5%   +4.0%  -1.3   0.92
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
