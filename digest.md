@@ -1,60 +1,61 @@
 # Alt Strength Digest - 2026-12-26
 
-**Regime [BTC_LED]:** BTC mixed vs trend, 24% of alts beating it - neutral; be selective.
+**Regime [BTC_LED]:** BTC mixed vs trend, 20% of alts beating it - neutral; be selective.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 56/103 above W, 31 above M, 8 above Q, 10 above Y.  BTC -17.9% vs monthly open.
+Breadth: 64/107 above W, 28 above M, 9 above Q, 9 above Y.  BTC -17.1% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
   XUSDUSDT       vol_trend=1.59  10d range=0.1%  days flagged=1
   UUSDT          vol_trend=1.90  10d range=0.2%  days flagged=1
 
 ## New IGNITE / RS-divergence flags
-  TUSDT          IGNITE         RS_7d=+4.5%  vol_z=5.2
-  MOVEUSDT       IGNITE         RS_7d=+31.3%  vol_z=2.3
-  MEUSDT         IGNITE         RS_7d=+25.1%  vol_z=2.4
-  GUSDT          RS-divergence  RS_7d=+10.8%  vol_z=-0.1
-  CATIUSDT       RS-divergence  RS_7d=+43.2%  vol_z=0.5
+  MOVEUSDT       IGNITE         RS_7d=+31.9%  vol_z=4.0
+  IDUSDT         IGNITE         RS_7d=+20.0%  vol_z=10.0
 
 ## New entrants to the Early top-20
-  #1   GUSDT          early=0.705  stage=-
-  #2   TUSDT          early=0.621  stage=IGNITE
-  #3   MOVEUSDT       early=0.596  stage=IGNITE
-  #4   MEUSDT         early=0.581  stage=IGNITE
-  #5   TOWNSUSDT      early=0.461  stage=-
-  #6   JTOUSDT        early=0.447  stage=-
-  #7   BMTUSDT        early=0.432  stage=RUN
-  #8   REDUSDT        early=0.428  stage=-
-  #9   XUSDUSDT       early=0.415  stage=ACCUM
-  #10  UUSDT          early=0.412  stage=ACCUM
-  #11  BATUSDT        early=0.403  stage=COOL
-  #12  PIXELUSDT      early=0.397  stage=COOL
-  #13  MSTRBUSDT      early=0.395  stage=-
-  #14  ZKCUSDT        early=0.387  stage=-
-  #15  ONDOUSDT       early=0.381  stage=-
-  #16  ZILUSDT        early=0.380  stage=RUN
-  #17  FOGOUSDT       early=0.378  stage=RUN
-  #18  GALAUSDT       early=0.375  stage=-
-  #19  CHIPUSDT       early=0.371  stage=-
-  #20  FORMUSDT       early=0.368  stage=-
+  #1   MOVEUSDT       early=0.592  stage=IGNITE
+  #2   IDUSDT         early=0.555  stage=IGNITE
+  #3   TOWNSUSDT      early=0.474  stage=-
+  #4   JTOUSDT        early=0.456  stage=-
+  #5   BMTUSDT        early=0.451  stage=RUN
+  #6   FOGOUSDT       early=0.429  stage=RUN
+  #7   XUSDUSDT       early=0.416  stage=ACCUM
+  #8   UUSDT          early=0.413  stage=ACCUM
+  #9   AIGENSYNUSDT   early=0.412  stage=RUN
+  #10  BATUSDT        early=0.409  stage=COOL
+  #11  ZKCUSDT        early=0.401  stage=-
+  #12  MSTRBUSDT      early=0.396  stage=-
+  #13  ONDOUSDT       early=0.386  stage=-
+  #14  ZILUSDT        early=0.386  stage=RUN
+  #15  GALAUSDT       early=0.379  stage=-
+  #16  WLDUSDT        early=0.371  stage=COOL
+  #17  DIAUSDT        early=0.369  stage=-
+  #18  CHIPUSDT       early=0.362  stage=-
+  #20  PUMPUSDT       early=0.346  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  ORCAUSDT       vol_z=8.7  rank=#30  stage=-
-  TUSDT          vol_z=5.2  rank=#2  stage=IGNITE
-  AUCTIONUSDT    vol_z=4.0  rank=#26  stage=-
+  IDUSDT         vol_z=10.0  rank=#2  stage=IGNITE
+  ORCAUSDT       vol_z=10.0  rank=#23  stage=COOL
+  TUSDT          vol_z=7.9  rank=#31  stage=COOL
+  AIGENSYNUSDT   vol_z=6.1  rank=#9  stage=RUN
+  AUCTIONUSDT    vol_z=4.6  rank=#43  stage=COOL
+  MEUSDT         vol_z=4.3  rank=#34  stage=-
+  MOVEUSDT       vol_z=4.0  rank=#1  stage=IGNITE
+  FOGOUSDT       vol_z=3.3  rank=#6  stage=RUN
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    GUSDT          -        0.705   0.773   +6.3%  +10.8%  +17.5%  -0.1   0.93
-2    TUSDT          IGNITE   0.621   0.795  +12.4%   +4.5%  +20.2%   5.2   0.67
-3    MOVEUSDT       IGNITE   0.596   0.807  +42.7%  +31.3%   +5.3%   2.3   0.17
-4    MEUSDT         IGNITE   0.581   0.830  +34.3%  +25.1%  +11.1%   2.4   0.34
-5    TOWNSUSDT      -        0.461   0.674   +2.7%   +5.0%   -6.7%  -0.2   3.58
-6    JTOUSDT        -        0.447   0.407   +1.1%   +5.5%   -7.7%  -1.4   1.16
-7    BMTUSDT        RUN      0.432   0.657   -0.5%  +14.2%   +9.9%  -0.4   3.66
-8    REDUSDT        -        0.428   0.644   +1.6%   +1.3%   +0.6%  -0.4   1.41
-9    XUSDUSDT       ACCUM    0.415   0.455   +1.9%   -3.9%  +23.6%  -1.3   1.59
-10   UUSDT          ACCUM    0.412   0.476   +1.9%   -3.9%  +23.7%  -1.4   1.90
+1    MOVEUSDT       IGNITE   0.592   0.815  +43.4%  +31.9%   +5.8%   4.0   0.17
+2    IDUSDT         IGNITE   0.555   0.881  +30.0%  +20.0%  +34.1%  10.0   0.44
+3    TOWNSUSDT      -        0.474   0.583   -1.6%   +0.7%  -10.6%   0.3   3.58
+4    JTOUSDT        -        0.456   0.438   -0.7%   +3.6%   -9.4%  -1.0   1.16
+5    BMTUSDT        RUN      0.451   0.598   -5.9%   +8.0%   +4.0%  -0.2   3.66
+6    FOGOUSDT       RUN      0.429   0.673   -2.0%   +3.9%   +6.4%   3.3   1.37
+7    XUSDUSDT       ACCUM    0.416   0.396   +1.0%   -4.7%  +22.5%  -1.3   1.59
+8    UUSDT          ACCUM    0.413   0.452   +1.0%   -4.8%  +22.6%  -1.2   1.90
+9    AIGENSYNUSDT   RUN      0.412   0.723   +2.4%   +7.3%   -3.0%   6.1   0.80
+10   BATUSDT        COOL     0.409   0.594   -2.0%   -3.5%   +6.7%   0.6   1.67
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
