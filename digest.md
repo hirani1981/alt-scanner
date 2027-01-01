@@ -1,66 +1,59 @@
-# Alt Strength Digest - 2026-12-31
+# Alt Strength Digest - 2027-01-01
 
-**Regime [BTC_LED]:** BTC mixed vs trend, 33% of alts beating it - neutral; be selective.
+**Regime [NEUTRAL]:** BTC mixed vs trend, 47% of alts beating it - neutral; be selective.
 _Default view sorts by ACCUM intensity, not Early or divergence (config v2). Regime is context only._
-Breadth: 60/146 above W, 42 above M, 12 above Q, 14 above Y.  BTC -17.3% vs monthly open.
+Breadth: 68/129 above W, 96 above M, 96 above Q, 96 above Y.  BTC -0.1% vs monthly open.
 
 ## New ACCUM flags (quiet accumulation, newly flagged)
   none
 
 ## New IGNITE / RS-divergence flags
-  DASHUSDT       IGNITE         RS_7d=+14.5%  vol_z=2.2
-  ZENUSDT        IGNITE         RS_7d=+15.2%  vol_z=2.2
-  TSTUSDT        IGNITE         RS_7d=+14.9%  vol_z=2.8
-  TURBOUSDT      IGNITE         RS_7d=+16.1%  vol_z=10.0
-  PUMPUSDT       RS-divergence  RS_7d=+14.4%  vol_z=1.3
-  ZECUSDT        RS-divergence  RS_7d=+27.2%  vol_z=0.6
+  SPELLUSDT      IGNITE         RS_7d=+16.8%  vol_z=6.4
+  TURBOUSDT      RS-divergence  RS_7d=+17.5%  vol_z=0.1
+  DASHUSDT       RS-divergence  RS_7d=+12.8%  vol_z=-0.9
+  ZECUSDT        RS-divergence  RS_7d=+27.1%  vol_z=-1.0
+  ZENUSDT        RS-divergence  RS_7d=+15.5%  vol_z=-0.8
 
 ## New entrants to the Early top-20
-  #1   PUMPUSDT       early=0.720  stage=RUN
-  #2   DASHUSDT       early=0.715  stage=IGNITE
-  #3   ZECUSDT        early=0.702  stage=RUN
-  #4   ZENUSDT        early=0.687  stage=IGNITE
-  #5   TSTUSDT        early=0.597  stage=IGNITE
-  #6   TURBOUSDT      early=0.591  stage=IGNITE
-  #7   CHIPUSDT       early=0.478  stage=-
-  #8   ZAMAUSDT       early=0.462  stage=-
-  #9   KMNOUSDT       early=0.444  stage=-
-  #10  PENGUUSDT      early=0.439  stage=-
-  #11  NIGHTUSDT      early=0.436  stage=-
-  #12  ARKMUSDT       early=0.406  stage=COOL
-  #13  CTSIUSDT       early=0.402  stage=-
-  #14  CETUSUSDT      early=0.400  stage=-
-  #15  BIOUSDT        early=0.395  stage=-
-  #16  YBUSDT         early=0.393  stage=-
-  #17  BANKUSDT       early=0.390  stage=RUN
-  #18  NEARUSDT       early=0.379  stage=-
-  #19  REDUSDT        early=0.379  stage=-
-  #20  AVNTUSDT       early=0.367  stage=-
+  #1   TURBOUSDT      early=0.731  stage=-
+  #2   DASHUSDT       early=0.714  stage=-
+  #3   ZECUSDT        early=0.697  stage=RUN
+  #4   ZENUSDT        early=0.690  stage=-
+  #5   SPELLUSDT      early=0.530  stage=IGNITE
+  #6   ZAMAUSDT       early=0.464  stage=-
+  #7   PENGUUSDT      early=0.430  stage=-
+  #8   RADUSDT        early=0.428  stage=-
+  #9   ARKMUSDT       early=0.422  stage=-
+  #10  PROVEUSDT      early=0.419  stage=-
+  #11  CHIPUSDT       early=0.419  stage=RUN
+  #12  KMNOUSDT       early=0.416  stage=RUN
+  #13  YBUSDT         early=0.402  stage=-
+  #14  REDUSDT        early=0.390  stage=-
+  #15  NEARUSDT       early=0.387  stage=-
+  #16  TSTUSDT        early=0.386  stage=-
+  #17  XAIUSDT        early=0.384  stage=-
+  #18  C98USDT        early=0.380  stage=-
+  #19  ENJUSDT        early=0.378  stage=-
+  #20  CETUSUSDT      early=0.378  stage=-
 
 ## Volume surge alerts (vol_z >= 3.0)
-  TURBOUSDT      vol_z=10.0  rank=#6  stage=IGNITE
-  PROVEUSDT      vol_z=10.0  rank=#44  stage=-
-  MINAUSDT       vol_z=10.0  rank=#40  stage=-
-  AMPUSDT        vol_z=9.7  rank=#99  stage=-
-  AVNTUSDT       vol_z=8.9  rank=#20  stage=-
-  ENJUSDT        vol_z=7.2  rank=#23  stage=-
-  ZKPUSDT        vol_z=5.8  rank=#22  stage=-
-  ZAMAUSDT       vol_z=5.2  rank=#8  stage=-
-  COWUSDT        vol_z=3.7  rank=#57  stage=EXT
+  BICOUSDT       vol_z=10.0  rank=#29  stage=-
+  SPELLUSDT      vol_z=6.4  rank=#5  stage=IGNITE
+  C98USDT        vol_z=3.5  rank=#18  stage=-
 
 ## Top 10 by Early score
 #    Symbol         Stage    Early  Strgth  RS 24h   RS 7d  RS 30d  VolZ  VolTr
 ------------------------------------------------------------------------------------
-1    PUMPUSDT       RUN      0.720   0.847   +6.3%  +14.4%  +53.1%   1.3   1.41
-2    DASHUSDT       IGNITE   0.715   0.744   +1.7%  +14.5%  +15.8%   2.2   1.25
-3    ZECUSDT        RUN      0.702   0.842   +7.2%  +27.2%  +50.8%   0.6   0.81
-4    ZENUSDT        IGNITE   0.687   0.820   +6.3%  +15.2%  +23.8%   2.2   0.97
-5    TSTUSDT        IGNITE   0.597   0.842  +15.9%  +14.9%  +27.0%   2.8   0.52
-6    TURBOUSDT      IGNITE   0.591   0.810  +23.7%  +16.1%  +15.8%  10.0   0.48
-7    CHIPUSDT       -        0.478   0.383   +4.7%  +15.5%  -13.8%  -0.8   1.06
-8    ZAMAUSDT       -        0.462   0.714   +6.6%  +21.8%  -15.8%   5.2   1.11
-9    KMNOUSDT       -        0.444   0.735  +10.1%  +16.5%   +2.4%   1.8   2.29
-10   PENGUUSDT      -        0.439   0.605   +1.3%   +4.6%   -3.1%   0.6   1.17
+1    TURBOUSDT      -        0.731   0.858   +0.9%  +17.5%  +14.6%   0.1   4.12
+2    DASHUSDT       -        0.714   0.733   +1.2%  +12.8%  +16.6%  -0.9   1.65
+3    ZECUSDT        RUN      0.697   0.764   +0.8%  +27.1%  +58.0%  -1.0   1.05
+4    ZENUSDT        -        0.690   0.796   +2.5%  +15.5%  +22.4%  -0.8   1.44
+5    SPELLUSDT      IGNITE   0.530   0.936  +21.6%  +16.8%  +21.1%   6.4   0.47
+6    ZAMAUSDT       -        0.464   0.733   +0.3%  +28.7%  -10.6%  -0.5   1.89
+7    PENGUUSDT      -        0.430   0.605   +1.6%   +8.4%   -2.4%  -1.1   1.39
+8    RADUSDT        -        0.428   0.441   -2.2%   +0.4%  -19.7%  -0.7   1.20
+9    ARKMUSDT       -        0.422   0.554   -0.6%   +0.8%   +2.9%  -0.3   3.31
+10   PROVEUSDT      -        0.419   0.784   +1.9%   +6.7%   -1.1%   0.1   3.30
 
 ---
 _config v2 (frozen 2026-06-11) — see HYPOTHESIS.md. Stored rank & validation cohorts remain Early-based._
